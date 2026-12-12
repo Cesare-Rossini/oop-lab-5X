@@ -1,0 +1,13 @@
+bin/
+build/
+*.class
+.gradle/
+gradlew
+gradlew.bat
+.idea
+.gradle/
+.vscode/
+*.iml
+*.class
+*.DS_Store
+deleteme/
