@@ -29,7 +29,7 @@ public final class UseSet {
          * 2) Populates such Collection with all the Strings representing numbers ranging from "1" to
          * "20" (both included)
          */
-        for (int i = 1; i <= 20; i++){
+        for (int i = 1; i <= ELEMS; i++){
             treeSet.add(String.valueOf(i));
         }
         /*
