@@ -11,8 +11,7 @@ public interface Warehouse {
     /**
      * Adds a product, assuming there is no other with same name already there.
      *
-     * @param p
-     *            the product to add
+     * @param p the product to add
      */
     void addProduct(Product p);
 
@@ -38,8 +37,7 @@ public interface Warehouse {
      * This method checks whether a product is stored in the {@link Warehouse}.
      * It must run in constant time.
      *
-     * @param p
-     *            the product
+     * @param p the product
      * @return true if the {@link Warehouse} contains the {@link Product}.
      */
     boolean containsProduct(Product p);
@@ -47,8 +45,7 @@ public interface Warehouse {
     /**
      * Given a product, returns its quantity in stock.
      *
-     * @param name
-     *            the product's name
+     * @param name the product's name
      * @return the amount of the product with that name, or -1 if it is not
      *         there
      */
